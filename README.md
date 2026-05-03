@@ -120,17 +120,6 @@ src/
 
 ---
 
-##  Decisões de Design
-
-**Tipografia:** Syne (display/headings) + DM Sans (body) + JetBrains Mono — trio que transmite tech premium sem ser genérico.
-
-**Paleta:** Azul `brand` (sky-500 range) como cor principal, laranja `accent` como destaque. Dark mode como padrão com suporte completo ao light.
-
-**Componentização:** Separação clara entre UI genérica (`ui/`), componentes de domínio (`product/`, `cart/`) e layout. Cada componente tem responsabilidade única.
-
-**Estado global vs local:** Zustand para carrinho, wishlist e tema (persistidos). Estado de filtros e paginação gerenciado no hook `useProducts` (estado de UI da página).
-
----
 
 ## API — dbTeste.json
 
