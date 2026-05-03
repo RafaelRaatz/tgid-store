@@ -1,0 +1,175 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro Max",
+      "price": 8999.90,
+      "category": "Smartphones",
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&q=80",
+      "description": "O iPhone 15 Pro Max conta com chip A17 Pro de 3nm, câmera principal de 48MP com zoom óptico 5x, tela Super Retina XDR de 6,7\" com ProMotion 120Hz e titânio grau aeroespacial. Bateria com duração de até 29 horas de reprodução de vídeo.",
+      "stock": 8,
+      "rating": 4.9,
+      "reviews": 312,
+      "featured": true
+    },
+
+    {
+      "id": 3,
+      "name": "MacBook Pro 14\" M3 Pro",
+      "price": 15999.90,
+      "category": "Notebooks",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80",
+      "description": "MacBook Pro com chip M3 Pro de 11 núcleos de CPU e 14 núcleos de GPU, tela Liquid Retina XDR de 14,2\" com ProMotion, até 18 horas de bateria e conectividade HDMI, SD card e MagSafe 3. Ideal para profissionais criativos.",
+      "stock": 3,
+      "rating": 4.9,
+      "reviews": 198,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Dell XPS 15 OLED",
+      "price": 12499.90,
+      "category": "Notebooks",
+      "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
+      "description": "Dell XPS 15 com tela OLED 3.5K de 15.6\", processador Intel Core i9-13900H, NVIDIA GeForce RTX 4070, 32GB DDR5 e SSD 1TB. Acabamento em alumínio premium com design ultrafino de apenas 18mm.",
+      "stock": 4,
+      "rating": 4.7,
+      "reviews": 154,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "iPad Pro 12.9\" M2",
+      "price": 9299.90,
+      "category": "Tablets",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&q=80",
+      "description": "iPad Pro com chip M2, tela Liquid Retina XDR de 12,9\" com ProMotion 120Hz, câmera traseira ProRes 4K, conector Thunderbolt / USB 4 e compatível com Apple Pencil 2ª geração e Magic Keyboard.",
+      "stock": 6,
+      "rating": 4.8,
+      "reviews": 221,
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "AirPods Pro 2ª Geração",
+      "price": 1899.90,
+      "category": "Áudio",
+      "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&q=80",
+      "description": "AirPods Pro com cancelamento ativo de ruído 2x mais eficaz, modo Transparência adaptativo, áudio espacial personalizado e até 30 horas de bateria com o estojo MagSafe. Chip H2 para experiência de áudio superior.",
+      "stock": 15,
+      "rating": 4.8,
+      "reviews": 445,
+      "featured": true
+    },
+    {
+      "id": 7,
+      "name": "Sony WH-1000XM5",
+      "price": 2199.90,
+      "category": "Áudio",
+      "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80",
+      "description": "Headphone over-ear com o melhor cancelamento de ruído do mercado, 8 microfones com processadores HD Noise Canceling, 30 horas de bateria, multipoint Bluetooth e design ultraleve de apenas 250g.",
+      "stock": 9,
+      "rating": 4.9,
+      "reviews": 367,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Apple Watch Series 9",
+      "price": 3299.90,
+      "category": "Wearables",
+      "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&q=80",
+      "description": "Apple Watch Series 9 com chip S9 SiP, tela Always-On Retina 2000 nits, Double Tap gesture, sensores de saúde avançados incluindo ECG e oxímetro, GPS de precisão e bateria de 18 horas.",
+      "stock": 11,
+      "rating": 4.7,
+      "reviews": 289,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "name": "PlayStation 5 Slim",
+      "price": 3899.90,
+      "category": "Games",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=600&q=80",
+      "description": "PS5 Slim com SSD de 1TB, leitor de disco removível, suporte a 8K, ray tracing, 120fps e áudio 3D Tempest. Design 30% menor que o modelo original com o mesmo poder de processamento.",
+      "stock": 2,
+      "rating": 4.9,
+      "reviews": 512,
+      "featured": true
+    },
+    {
+      "id": 10,
+      "name": "NVIDIA RTX 4080 Super",
+      "price": 6999.90,
+      "category": "Hardware",
+      "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600&q=80",
+      "description": "Placa de vídeo RTX 4080 Super com 16GB GDDR6X, arquitetura Ada Lovelace, DLSS 3.5 com Frame Generation e Ray Reconstruction, suporte a 4K gaming com mais de 60fps em qualquer título.",
+      "stock": 4,
+      "rating": 4.8,
+      "reviews": 178,
+      "featured": false
+    },
+ 
+    {
+      "id": 12,
+      "name": "DJI Mini 4 Pro",
+      "price": 5499.90,
+      "category": "Drones",
+      "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600&q=80",
+      "description": "Drone compacto sub-249g com câmera de 48MP, vídeo 4K/60fps HDR, omnidirecional obstacle sensing, ActiveTrack 360°, até 34 min de voo e transmissão de 20km com O4. Não requer habilitação em muitos países.",
+      "stock": 6,
+      "rating": 4.7,
+      "reviews": 143,
+      "featured": false
+    },
+    {
+      "id": 13,
+      "name": "Logitech MX Master 3S",
+      "price": 699.90,
+      "category": "Periféricos",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&q=80",
+      "description": "Mouse ergonômico premium com sensor 8K DPI, scroll MagSpeed eletromagnético, botões laterais programáveis, conexão Bolt USB ou Bluetooth para até 3 dispositivos e bateria de 70 dias.",
+      "stock": 20,
+      "rating": 4.8,
+      "reviews": 678,
+      "featured": false
+    },
+    {
+      "id": 14,
+      "name": "Samsung 990 Pro SSD 2TB",
+      "price": 1099.90,
+      "category": "Hardware",
+      "image": "https://images.unsplash.com/photo-1597138804456-e7dca7f59d54?w=600&q=80",
+      "description": "SSD NVMe M.2 PCIe 4.0 com velocidade de leitura sequencial de 7.450 MB/s e escrita de 6.900 MB/s, tecnologia de resfriamento avançado com radiador embutido e garantia de 5 anos.",
+      "stock": 12,
+      "rating": 4.8,
+      "reviews": 298,
+      "featured": false
+    },
+    {
+      "id": 15,
+      "name": "Keychron Q1 Pro",
+      "price": 1199.90,
+      "category": "Periféricos",
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&q=80",
+      "description": "Teclado mecânico 75% em alumínio anodizado CNC, switches Gateron G Pro 3.0, hot-swap PCB, QMK/VIA suportado, RGB por tecla, conexão Bluetooth 5.1 multidispositivo ou USB-C com fio.",
+      "stock": 7,
+      "rating": 4.7,
+      "reviews": 189,
+      "featured": false
+    },
+    {
+      "id": 16,
+      "name": "GoPro Hero 12 Black",
+      "price": 2499.90,
+      "category": "Câmeras",
+      "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&q=80",
+      "description": "Câmera de ação com vídeo 5.3K60fps, foto 27MP, HyperSmooth 6.0, AutoBoost, protegida contra água até 10m, TimeWarp 3.0 e bateria Enduro com duração 38% maior que a geração anterior.",
+      "stock": 9,
+      "rating": 4.7,
+      "reviews": 267,
+      "featured": false
+    }
+  ],
+  "favorites": []
+}
